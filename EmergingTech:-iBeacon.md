@@ -1,3 +1,5 @@
+
+***
 #Emerging Technology - IBeacon
 https://www.youtube.com/watch?v=SrsHBjzt2E8
 
@@ -51,3 +53,5 @@ The potential benefit of iBeacon technology is phenomenal in a vast number of in
 * No more door hangers!
 	
 Because of its capability to connect the virtual and real world, the data it generates that will be helpful for analysis and its potential for application in a broad range of industries, I am very interested in seeing what its future is like and how the technology will continue to be innovated and evolve, and I hope you are too! 
+
+Slides: https://1drv.ms/p/s!AqzL_bNye1hFhnVb21qMGXEzxvy9
