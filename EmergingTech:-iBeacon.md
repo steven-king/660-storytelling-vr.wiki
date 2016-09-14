@@ -50,4 +50,4 @@ The potential benefit of iBeacon technology is phenomenal in a vast number of in
 * In-Room controls
 * No more door hangers!
 	
-Because of its capability to connect the virtual and real world, the data it generates that will be helpful for analysis and its potential for application in a broad range of industries, iBeacon, I am very interested in seeing what its future is like and how the technology will continue to be innovated and evolve, and I hope you are too! 
+Because of its capability to connect the virtual and real world, the data it generates that will be helpful for analysis and its potential for application in a broad range of industries, I am very interested in seeing what its future is like and how the technology will continue to be innovated and evolve, and I hope you are too! 
