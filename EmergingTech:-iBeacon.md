@@ -1,7 +1,7 @@
-#Emerging Technology - Ibeacons
+#Emerging Technology - IBeacon
 https://www.youtube.com/watch?v=SrsHBjzt2E8
 
-####What is iBeancons and Beacons?
+####What is iBeancon and Beacon?
 
 Announced at the Apple Worldwide Developers Conference in 2013, iBeacon implements Bluetooth Low Energy (BLE) wireless 
 technology (also known as Bluetooth Smart) for the indoor proximity system. It provides mobile apps with a whole new level 
