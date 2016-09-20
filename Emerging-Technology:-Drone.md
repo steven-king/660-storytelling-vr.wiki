@@ -48,6 +48,6 @@ Drones have already become an important tool in journalism and media field. Sinc
 Of course. A beginner’s drone can cost about $100. With more features adding on, the price may vary to $1000, or more. But using drone can be dangerous, so it requires multi-disciplinary professional knowledge like pilot, photography and a lot practice to drive them well. You’ll also need a certification from Federal Aviation Administration(FAA) in order to use drone from commercial purposes.
 
 
-# Ethical Dilemma
+# Ethical Dilemma?
 
 The has been controversies about privacy over drone use. EPIC has sues FAA for their failure to establish drone privacy safeguards. If without regulation, drones definitely present a threat to privacy as they can to undertake constant, persistent surveillance to a degree that the traditional method of video shooting are unable to achieve. Drone hobbyists or professionals need to put privacy and the boundaries into consideration while unlocking new forms of creativity.
