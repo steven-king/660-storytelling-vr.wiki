@@ -1,3 +1,5 @@
+[Slides](https://docs.google.com/presentation/d/1EoOxLbCojfw3MoLKljJn1zmQp_WcwIyGZo8Gj9jMmn8/edit?usp=sharing)
+
 ## What is it?
 Smart contact lens are a form of wearable technology. The proposed functions vary from augmented reality HUDs to medical tools. The ones that are currently most feasible feature a sensor and a transmitter to an external device. Other proposed ones would use video displays or micro-projectors to create visuals.
 
