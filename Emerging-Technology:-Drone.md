@@ -51,3 +51,6 @@ Of course. A beginner’s drone can cost about $100. With more features adding o
 # Ethical Dilemma?
 
 The has been controversies about privacy over drone use. EPIC has sues FAA for their failure to establish drone privacy safeguards. If without regulation, drones definitely present a threat to privacy as they can to undertake constant, persistent surveillance to a degree that the traditional method of video shooting are unable to achieve. Drone hobbyists or professionals need to put privacy and the boundaries into consideration while unlocking new forms of creativity.
+
+
+[Slides](https://drive.google.com/open?id=16tybSWbPDjWb1cxcnkURd7tozpFu85hVcWy5L15vQQE)
