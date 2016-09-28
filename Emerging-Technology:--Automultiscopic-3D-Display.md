@@ -7,6 +7,8 @@ The automultiscopic display turns what most people have only seen in science fic
 
 Automultiscopic technology is being experimented with at the University of Southern California’s Institute of Creative Technology.  USC is working on both the technology of this display technology and its storytelling applications.  Automultiscopic displays work by capturing a subject from 30 or more different perspectives in what is called a Light Stage, generating a 3D rendering of the subject through a process called linear blending, and projecting the rendering from an array of around 200 projectors onto an anisotropic screen.  This effectively creates a hologram.
 
+![](https://www.fxguide.com/wp-content/uploads/2012/05/mike_paul.jpg?7ecd21)
+
 #Storytelling Potential
 ![](http://www.ottawajewishbulletin.com/wp-content/uploads/2015/03/Pinchas-Gutter-by-David-Kawai-The-Ottawa-Citizen.jpg)
 
