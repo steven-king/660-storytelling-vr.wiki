@@ -21,3 +21,8 @@ This technology is not free of issues.  Firstly, the image is 3D from left to ri
 #The Future
 
 Automultiscopic projection will be a great tool for storytelling in the future.  It may not be incorporated into mainstream entertainment for a long time due to the technological boundaries, but it is quickly becoming a powerful storytelling platform that museums or colleges could start using for education.
+
+##Sources
+
+https://www.youtube.com/watch?v=CIo-epgTjCs
+"Building a Life-Size Automultiscopic Display Using Consumer Hardware." GPU Technology Confrence. http://ict.usc.edu/pubs/Building%20a%20Life-Size%20Automultiscopic%20Display%20Using%20Consumer%20Hardware.pdf
