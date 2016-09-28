@@ -1,5 +1,7 @@
 # Emerging Technology - Snap Inc. Spectacles
 
+![](https://si.wsj.net/public/resources/images/BN-PV313_1016SP_8H_20160914152014.jpg)
+
 On September 24th, Snapchat founder and CEO Evan Spiegel announced that Snapchat was changing its name to Snap Inc. to encompass other products the team is developing. He followed that up with an announcement that Snap Inc. would soon be rolling out a new product they call 'Spectacles' - see the video linked below.
 
 [Snap Inc. - Introducing Spectacles](https://www.youtube.com/watch?v=XqkOFLBSJR8)
@@ -47,6 +49,7 @@ http://www.cnbc.com/2016/09/25/heres-how-snapchats-new-spectacles-work.html
 http://www.wsj.com/articles/snapchat-releases-first-hardware-product-spectacles-1474682719
 
 ## Images  
+https://si.wsj.net/public/resources/images/BN-PV313_1016SP_8H_20160914152014.jpg  
 http://cdn1.tnwcdn.com/wp-content/blogs.dir/1/files/2016/09/Spectacles-796x520.png  
 http://cdn1.tnwcdn.com/wp-content/blogs.dir/1/files/2016/09/Screen-Shot-2016-09-24-at-09.39.06-796x364.png  
 https://tctechcrunch2011.files.wordpress.com/2016/09/snapchat-spectacles.png?w=1279&h=727&crop=1  
