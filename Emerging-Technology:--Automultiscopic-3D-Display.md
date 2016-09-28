@@ -25,4 +25,5 @@ Automultiscopic projection will be a great tool for storytelling in the future. 
 ##Sources
 
 https://www.youtube.com/watch?v=CIo-epgTjCs
+
 "Building a Life-Size Automultiscopic Display Using Consumer Hardware." GPU Technology Confrence. http://ict.usc.edu/pubs/Building%20a%20Life-Size%20Automultiscopic%20Display%20Using%20Consumer%20Hardware.pdf
