@@ -23,3 +23,6 @@ Even though there are places to improve on until this kind of technology becomes
 _____________
 
 Overall, I am quite interested in the future in this type of technology. I think it could be something that seriously takes off in a few different settings, and I am particularly excited to see how it develops in the educational world.
+_____________
+
+video for more info >> https://www.youtube.com/watch?v=MjETHULN2U0 
