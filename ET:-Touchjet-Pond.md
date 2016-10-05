@@ -4,7 +4,7 @@
 
 After many years of development, the most recent version of Touchjet Pond wasreleased about a year ago and provides great insight into the future of interactive displays. Running on the Android operating system, Pond is a mashup of a projector and a tablet. Weighing 9.4 ounces and fitting into the palm of a hand, Pond offers a portable projection system that can be used for education, playing games, watching movies, and more. Ringing in at $599, Pond may sound pricier than your average "tablet", but it is far cheaper than most in classroom interactive white boards. 
 
-http://img-2.newatlas.com/DSC_0870.JPG?auto=format%2Ccompress&fit=max&h=670&q=60&w=1000&s=9852d6e521abc45a8ec03303a9481a83
+https://photos.prnewswire.com/prnvar/20150626/225885
 
 ## How it works
 
@@ -12,7 +12,7 @@ The Pond contains a small, but fierce computer; speakers; micro-USB and HDMI por
 
 The screen can be projected in different size ratios that the user can specify. It can also be put onto the tripod so that it can be projected from the correct angle or onto a wall. 
 
-http://img-1.newatlas.com/DSC_2303.JPG?auto=format%2Ccompress&ch=Width%2CDPR&fit=max&h=700&q=60&w=616&s=cce2095a83d5790cd7a4dad34a3bdd31
+http://led-projectors.net/wp-content/uploads/2015/06/panel3.jpg
 
 ### Importance in the world of tech
 
