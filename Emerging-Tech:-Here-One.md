@@ -1,4 +1,6 @@
-![](https://www.google.com/search?q=Here+One&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj_pb2709XPAhXHFz4KHSkTCI8Q_AUICygE&biw=1097&bih=617#imgrc=9UhsyYw3R-ZTUM%3A)# What is the Here One?
+![](http://cdn.slashgear.com/wp-content/uploads/2016/06/3_Here_One_Both_Colors-980x420.jpg)
+
+# What is the Here One?
 
 Here One is an augmented reality device created by Doppler Labs that amplifies a user's auditory system. Instead of enhancing vision like the majority of augmented reality technologies, Here One seeks to enhance audio in real-time. According to the website, Here One is the first “all-in-one, truly wireless listening system.” The first product by Doppler Labs was actually Here Active Listening, a similar device designed for sound control, EQ, and sound effects. Doppler Labs released 10,000 units of Here Active Listening at the beginning of 2016, and now, with user-feedback, is making Here Now their first widely-available product. The release of Here One (set at the end of this year) incorporates features from Here Active Listening, while adding other augmented reality features as well. The price is set at $299.99 and it contains two wireless smart earbuds (black or white) that connect to a phone app via bluetooth. 
 
@@ -15,6 +17,8 @@ These smart earbuds have a variety of features, including:
 # How does it work?
 Because Here One isn't on the market, there isn't a tremendous amount of information on how some of the features work. You can get a good idea of how sound control and effects are by looking at this video (start at 1:10): https://youtu.be/T4gi1C4IzGw?t=1m10s
 
+![](http://www.wareable.com/media/images/2016/06/here-one-earbuds-1467117942-yyt8-column-width-inline.jpg)
+
 # Importance in the world of tech:
 As I was reading more about Here One and listening more to CEO of Doppler Labs, Noah Kraft, I am convinced that Augmented Reality Audio could be the future of AR/VR technology, especially as we are already seeing a shift to wireless AND wearable technology today (ex: Apple's iPhone 7). Unlike Google Glass, this wireless earpiece does not create as much "social distortion" either, and users will be less embarrassed to wear them. There isn't a physical screen in between two people having a conversation (like with other AR headsets), which impedes on natural conversation. And, unlike headphones, Here One seeks to enhance the world rather than tune everything out. 
 
@@ -29,3 +33,7 @@ Kraft also describes one scenario where someone goes to a baseball game while we
 
 # Awards
 Here Active Listening was listed on Time Magazine's "Best Inventions of 2015" list (a list that also featured drones and Google Cardboard), and won SXSW's "Best of Show 2016" award (an award that "overall best exemplifies the values of innovation, inspiration, and creativity"). 
+
+#Sources
+* Here One Official Site: https://hereplus.me/
+* Hot in Tech Interview with Noah Kraft: https://www.youtube.com/watch?v=kIcEZiM6kZg
