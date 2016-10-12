@@ -35,7 +35,7 @@ It adds another level of interactivity to media as well. Before starting an inte
 http://www.pcworld.com/article/3128025/wearables/panasonic-has-a-technology-for-transmitting-data-by-human-touch.html
 http://themerkle.com/human-touch-data-transfer-technology-was-just-unveiled-by-panasonic/
 https://www.youtube.com/watch?v=gdXP7Niszxo
-
+http://www.pewinternet.org/2015/04/01/us-smartphone-use-in-2015/
 
 
 
