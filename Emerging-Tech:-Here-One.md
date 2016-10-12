@@ -19,14 +19,14 @@ Because Here One isn't on the market, there isn't a tremendous amount of informa
 
 ![](http://www.wareable.com/media/images/2016/06/here-one-earbuds-1467117942-yyt8-column-width-inline.jpg)
 
-# Importance in the world of tech:
+# Importance in the world of tech
 As I was reading more about Here One and listening more to CEO of Doppler Labs, Noah Kraft, I am convinced that Augmented Reality Audio could be the future of AR/VR technology, especially as we are already seeing a shift to wireless AND wearable technology today (ex: Apple's iPhone 7). Unlike Google Glass, this wireless earpiece does not create as much "social distortion" either, and users will be less embarrassed to wear them. There isn't a physical screen in between two people having a conversation (like with other AR headsets), which impedes on natural conversation. And, unlike headphones, Here One seeks to enhance the world rather than tune everything out. 
 
 Doppler Labs has done a lot of testing with their previous earbuds and they say that fit is one of their top priorities. They would like to reassure the public that what they are getting is high-quality and that they should not worry "what if one falls out?" They are working on accessories - such as hooks - but more for psychological reasons than technical (again so that they can reassure the user). 
 
 While Here Active Listening originally concentrated on music, Here One is widening their focus: they are going to incorporate a social component as well. Kraft would like to combine AR with music streaming (ex: Tidal, Apple Music), as well as incorporate artificial intelligence. Here foresees a future where AI will be very prominent, and he describes very real-life scenarios where Here One could be beneficial. One scenario depicts a person subtly wearing an earpiece and the AI would automatically "book a restaurant reservation" just by hearing it in conversation. Lastly, the price, while expensive, is comparable to other high-end headphones like Beats and Sony.
 
-# Importance in the world of storytelling:
+# Importance in the world of storytelling
 I can see a lot of uses where Here One could be useful in the world of storytelling. One instance is using the sound control feature. It could be beneficial if a journalist is interviewing someone in a noisy room and wants to tune out outside noise. 
 
 Kraft also describes one scenario where someone goes to a baseball game while wearing Here One. The person would be able to listen to stats in one ear at 20% and commentary in the other ear at another sound level, all while not impeding outside noise. 
