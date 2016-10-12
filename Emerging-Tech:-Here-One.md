@@ -31,6 +31,8 @@ I can see a lot of uses where Here One could be useful in the world of storytell
 
 Kraft also describes one scenario where someone goes to a baseball game while wearing Here One. The person would be able to listen to stats in one ear at 20% and commentary in the other ear at another sound level, all while not impeding outside noise. 
 
+![](https://res.cloudinary.com/hereone/image/upload/q_auto:best/v1/images/home-app.png)
+
 # Awards
 Here Active Listening was listed on Time Magazine's "Best Inventions of 2015" list (a list that also featured drones and Google Cardboard), and won SXSW's "Best of Show 2016" award (an award that "overall best exemplifies the values of innovation, inspiration, and creativity"). 
 
