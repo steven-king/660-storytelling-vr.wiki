@@ -1,5 +1,6 @@
 # What is NormalTouch and TextureTouch?
 [video](https://youtu.be/SC5v3u0vmm4)
+
 NormalTouch and TextureTouch are two novel methods devised by Microsoft Research for more realistic feedback on virtual reality controllers. They bring kinesthetic into the VR space, offering two types of force-feedback applied to fully-tracked motion controllers. 
 
 # How does it work?
