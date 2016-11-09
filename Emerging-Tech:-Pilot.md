@@ -45,3 +45,6 @@ https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5mpD_HwSXqakMw3p03deLmjYb
 
 **Video:**
 https://www.youtube.com/watch?v=ojzCYgli1t0
+
+**Presentation:**
+https://docs.google.com/presentation/d/1rFX6izHnzXUL769-m3aPpBt6dix6oc-Rw7kxQ6XO28M/edit#slide=id.p
