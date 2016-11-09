@@ -37,5 +37,6 @@ Kraft also describes one scenario where someone goes to a baseball game while we
 Here Active Listening was listed on Time Magazine's "Best Inventions of 2015" list (a list that also featured drones and Google Cardboard), and won SXSW's "Best of Show 2016" award (an award that "overall best exemplifies the values of innovation, inspiration, and creativity"). 
 
 #Sources
+* Google Slides: https://docs.google.com/presentation/d/1-cfVt58qYC0rvDJ6AvOtU3IDXDdEPp_2NDWd22dd2oI/edit?usp=sharing 
 * Here One Official Site: https://hereplus.me/
 * Hot in Tech Interview with Noah Kraft: https://www.youtube.com/watch?v=kIcEZiM6kZg
