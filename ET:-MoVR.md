@@ -10,3 +10,8 @@ An issue with mmWaves is that they require a direct line of sight between the tr
 ![](http://www.theinquirer.net/IMG/964/348964/vodafone-vr-618-580x358.jpeg?1479298510)
 # What's its impact on storytelling and the future?
 With MoVR in headsets, users are untethered and can have more immersive experiences. This can encourage developers and designers to create environments with more room for exploration and more active movement. Without the worry of keeping users within so many feet of the computer, the environments can ask the user to jump, spin, roll and much more without the risk of tripping or running out of cord. The creators believe in the future they can make the system as small as a smartphone so several could be present in a room, allowing users to use VR simultaneously without interfering with one another's signal.
+
+# Sources
+https://haptic.al/mit-wireless-virtual-reality-4e277bc37fd4#.1tvrin900
+http://www.theinquirer.net/inquirer/news/2477444/mits-new-movr-tech-cuts-the-cord-on-virtual-reality-headsets
+http://www.csail.mit.edu/enabling_wireless_virtual_reality
