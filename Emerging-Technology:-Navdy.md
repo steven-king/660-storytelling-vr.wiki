@@ -28,7 +28,7 @@ Of course, one of the most attractive things about Navdy is that you don’t hav
 Navdy is partnering up with Harmen, a leading manufacturer of professional audio, video, lighting and control systems to make its product available not only on their startup website, but worldwide. Harman, which has working relationships with carmakers including Ford, Fiat-Chrysler, Subaru, Toyota, Lexus, Audi, GM, and Mercedes-Benz, will make Harman-branded Navdy units available to its automotive partners globally in January of 2017. Going forward, it will distribute Navdy to specialty auto shops, audio retailers, and select mobile carriers
 
 #Importance in Storytelling
-Future integrations
+Since the product is still fairly new, it's only been developed with common functionalities those that would be helpful for a driver. Future integrations would allow for a wider spread of usage with a device like this, journalists would be able to use it to vlog and document drives since the device already comes with a driver facing camera. The device also has potential to project various things onto the HUD such as breaking news. The successful launch of this kickstarter could also lead the way for future augmented reality technologies for cars.
 
 #Sources
 http://www.digitaltrends.com/cars/navdy-review/
