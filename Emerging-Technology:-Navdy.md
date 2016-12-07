@@ -32,5 +32,7 @@ Since the product is still fairly new, it's only been developed with common func
 
 #Sources
 http://www.digitaltrends.com/cars/navdy-review/
+
 https://www.engadget.com/2016/10/25/driving-while-connected-with-the-navdy-heads-up-display/
+
 http://www.digitaltrends.com/cars/navdy-harman-partnership/
