@@ -1,5 +1,7 @@
 # Emerging Tech: Li-Fi Technology
 
+[Presentation](https://docs.google.com/presentation/d/1FDpRr2EdNF6DCiPqu5NiYC0Sf_1V8pUU6s2UNmqyil0/edit?usp=sharing)
+
 ![](http://photontransfer.com/blog/wp-content/uploads/2016/03/li-fi-photonics.jpg)
 
 ## What is it?
