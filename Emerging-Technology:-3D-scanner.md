@@ -4,6 +4,8 @@ The Artic Space Spider 3d scanner was originally released (version 1.0) in April
 
 The scanner utilizes blue light technology to capture small objects or intricate details in high resolution with steadfast accuracy and brilliant color. 
 
+Arctic shares that Space Spider offers almost unlimited possibilities in areas such as reverse engineering, quality control, product design and manufacturing.
+
 # What is it used for?
 
 The Artic Space Spider 3d scanner has use recommendations in many disciplines: industrial design & manufacturing, healthcare, science & education, and art & design. Arctic shares case notes on their website for uses in each of these application areas: https://www.artec3d.com/3d-scanner/artec-spider. 
